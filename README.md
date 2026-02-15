@@ -7,6 +7,8 @@ Minimal research project for comparing:
 
 Dataset: `data/fake_news_dataset_4000_rows.csv` (4k rows, binary labels).
 
+Source: [Kaggle - Fake and Real News Dataset (4K)](https://www.kaggle.com/datasets/amar5693/fake-and-real-news-dataset-4k/data)
+
 ## Workflow
 
 1. Prepare instruction data (3000 train / 1000 test)
