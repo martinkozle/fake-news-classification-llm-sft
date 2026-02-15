@@ -133,3 +133,4 @@ Each evaluation directory contains:
 
 - Baseline metrics: [runs/baseline_qwen3_8b/metrics.json](runs/baseline_qwen3_8b/metrics.json)
 - Fine-tuned metrics: [runs/sft_qwen3_8b/metrics.json](runs/sft_qwen3_8b/metrics.json)
+- Weights & Biases run: [wandb.ai/martinkozle/fake-news-llm-sft/runs/3n6wfa61](https://wandb.ai/martinkozle/fake-news-llm-sft/runs/3n6wfa61)
